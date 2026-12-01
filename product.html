@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.product">[BRAND]</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- The words on this page are in js/i18n.js: look up the data-i18n="..." key there. -->
+  <!-- The header and footer are filled in by js/main.js. -->
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <!-- Product details come from js/products.js -->
+    <section id="product" class="section product"></section>
+
+    <section id="related-section" class="section">
+      <h2 data-i18n="product.related"></h2>
+      <div id="related" class="grid"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

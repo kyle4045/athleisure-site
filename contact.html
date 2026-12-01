@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.contact">[BRAND]</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- The words on this page are in js/i18n.js: look up the data-i18n="..." key there. -->
+  <!-- The header and footer are filled in by js/main.js. -->
+  <header id="site-header" class="site-header"></header>
+
+  <main class="section contact">
+    <div>
+      <h1 data-i18n="contact.title"></h1>
+      <p data-i18n="contact.intro"></p>
+      <p class="contact-details">
+        <span data-i18n="info.email"></span>
+        <span data-i18n="info.instagram"></span>
+      </p>
+    </div>
+
+    <form id="contact-form" class="form">
+      <label for="name" data-i18n="contact.name"></label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+
+      <label for="email" data-i18n="contact.email"></label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <label for="message" data-i18n="contact.message"></label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <button class="button" type="submit" data-i18n="contact.send"></button>
+      <div role="status"><p id="contact-sent" class="contact-sent" data-i18n="contact.sent" hidden></p></div>
+    </form>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

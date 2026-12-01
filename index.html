@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.home">[BRAND]</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- The words on this page are in js/i18n.js: look up the data-i18n="..." key there. -->
+  <!-- The header and footer are filled in by js/main.js. -->
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="img-box"><img src="images/hero.jpg" alt="" data-i18n-alt="alt.hero"></div>
+      <div class="hero-text">
+        <h1 data-i18n="hero.title"></h1>
+        <p data-i18n="hero.line"></p>
+        <a class="button button-light" href="shop.html" data-i18n="hero.button"></a>
+      </div>
+    </section>
+
+    <!-- 2. Category tiles -->
+    <section class="section">
+      <h2 data-i18n="home.categories"></h2>
+      <div class="tiles">
+        <a class="tile" href="shop.html?cat=tops">
+          <span class="img-box"><img src="images/tile-tops.jpg" alt=""></span>
+          <span class="tile-label line-link" data-i18n="cat.tops"></span>
+        </a>
+        <a class="tile" href="shop.html?cat=bottoms">
+          <span class="img-box"><img src="images/tile-bottoms.jpg" alt=""></span>
+          <span class="tile-label line-link" data-i18n="cat.bottoms"></span>
+        </a>
+        <a class="tile" href="shop.html?cat=accessories">
+          <span class="img-box"><img src="images/tile-accessories.jpg" alt=""></span>
+          <span class="tile-label line-link" data-i18n="cat.accessories"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Featured products (featured: true in js/products.js) -->
+    <section class="section">
+      <h2 data-i18n="home.featured"></h2>
+      <div id="featured" class="grid"></div>
+    </section>
+
+    <!-- 4. Story -->
+    <section class="section story">
+      <div class="img-box"><img src="images/story.jpg" alt="" data-i18n-alt="alt.story"></div>
+      <div class="story-text">
+        <p data-i18n="story.line"></p>
+        <a class="text-link" href="about.html" data-i18n="story.link"></a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

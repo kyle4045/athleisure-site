@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.profile">[BRAND]</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- The words on this page are in js/i18n.js: look up the data-i18n="..." key there. -->
+  <!-- The header and footer are filled in by js/main.js. -->
+  <header id="site-header" class="site-header"></header>
+
+  <main class="section">
+    <!-- Shown when logged out -->
+    <section id="login" class="login" hidden>
+      <div class="login-tabs">
+        <button id="tab-login" class="line-link" type="button" aria-pressed="true" data-i18n="profile.login"></button>
+        <button id="tab-signup" class="line-link" type="button" aria-pressed="false" data-i18n="profile.signup"></button>
+      </div>
+      <form id="login-form" class="form" autocomplete="off">
+        <div id="name-row" hidden>
+          <label for="login-name" data-i18n="profile.name"></label>
+          <input id="login-name" type="text" required disabled>
+        </div>
+        <label for="login-email" data-i18n="profile.email"></label>
+        <input id="login-email" type="email" required>
+
+        <label for="login-password" data-i18n="profile.password"></label>
+        <input id="login-password" type="password" autocomplete="off" required>
+
+        <p class="form-note" data-i18n="profile.note"></p>
+        <button id="login-button" class="button" type="submit" data-i18n="profile.login"></button>
+      </form>
+    </section>
+
+    <!-- Shown when logged in -->
+    <section id="account" class="account" hidden>
+      <div>
+        <h1 data-i18n="profile.title"></h1>
+        <p id="account-name" class="account-name"></p>
+        <p id="account-email" class="account-email"></p>
+        <button id="logout-button" class="button" type="button" data-i18n="profile.logout"></button>
+      </div>
+      <div>
+        <h2 data-i18n="profile.orders"></h2>
+        <ul id="orders" class="orders"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
