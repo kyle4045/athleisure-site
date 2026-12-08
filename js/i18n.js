@@ -7,9 +7,9 @@
    ============================================================ */
 
 // The three things you will change first.
-// [BRAND] is also in the <title> of each .html file:
+// OFFRACK is also in the <title> of each .html file:
 // use Find & Replace on the whole folder to change it everywhere.
-const BRAND = "[BRAND]";
+const BRAND = "OFFRACK";
 const EMAIL = "hello@example.com";
 const INSTAGRAM = "@yourbrand";
 

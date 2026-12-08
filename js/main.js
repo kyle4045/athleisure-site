@@ -410,8 +410,8 @@ function translateFormErrors(form) {
 // Pretend login: only a name and email are remembered, in this browser.
 // The password is never read, saved or sent.
 const SAMPLE_ORDERS = [
-  { number: "1042", date: "2026-11-18", status: "profile.shipped", items: ["03", "05"] },
-  { number: "1017", date: "2026-10-02", status: "profile.delivered", items: ["01", "08"] }
+  { number: "1042", date: "2026-11-18", status: "profile.shipped", items: ["04", "02"] },
+  { number: "1017", date: "2026-10-02", status: "profile.delivered", items: ["01", "06"] }
 ];
 
 function loadUser() {

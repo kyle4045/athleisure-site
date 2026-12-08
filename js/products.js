@@ -15,113 +15,77 @@ const PRODUCTS = [
   {
     id: "01",
     category: "tops",
-    name: { en: "Training Tee", zh: "訓練短袖上衣" },
-    price: 980,
+    name: { en: "Baselayer Tee", zh: "機能底層短袖" },
+    price: 1080,
     description: {
-      en: "A light, quick-drying tee with room through the shoulders and a straight hem that stays put when you lift.",
-      zh: "輕薄快乾的短袖上衣。肩部活動空間充足，直筒下襬在重訓時也不易上滑。"
+      en: "A close-fitting baselayer in light stretch fabric. Raglan sleeves move with you on presses and pulls, and it dries fast between sets.",
+      zh: "輕薄彈性布料的貼身底層衣。插肩袖設計，推舉、划船都好活動，組間休息就快乾。"
     },
     images: ["images/product-01-a.jpg", "images/product-01-b.jpg"],
     featured: true
   },
   {
-    id: "02",
+    id: "03",
     category: "tops",
-    name: { en: "Cut-Off Tank", zh: "寬袖口背心" },
-    price: 780,
+    name: { en: "Seamless Tee", zh: "無縫針織短袖" },
+    price: 1380,
     description: {
-      en: "Deep armholes and soft cotton jersey, made for hot gyms and long sets.",
-      zh: "加深袖口搭配柔軟棉料，適合悶熱的健身房與長時間訓練。"
+      en: "Knitted in one piece, so there are no side seams to rub. Tonal panels on the shoulders and sides follow the shape of your upper body.",
+      zh: "一體成型針織，側邊沒有車縫線，不易摩擦。肩部與側身的同色系織紋，順著上半身線條。"
     },
-    images: ["images/product-02-a.jpg", "images/product-02-b.jpg"],
+    images: ["images/product-03-a.jpg", "images/product-03-b.jpg"],
     featured: false
   },
   {
-    id: "03",
-    category: "tops",
-    name: { en: "Heavyweight Hoodie", zh: "重磅連帽上衣" },
-    price: 1980,
-    description: {
-      en: "Thick brushed fleece with a boxy fit and a double-layer hood that holds its shape.",
-      zh: "厚實內刷毛布料，寬鬆版型，雙層帽子挺而不塌。"
-    },
-    images: ["images/product-03-a.jpg", "images/product-03-b.jpg"],
-    featured: true
-  },
-
-  // ---------- BOTTOMS ----------
-  {
     id: "04",
-    category: "bottoms",
-    name: { en: "Training Shorts", zh: "訓練短褲" },
-    price: 1080,
+    category: "tops",
+    name: { en: "Oversized Back-Print Tee", zh: "寬版背後大字短袖" },
+    price: 1280,
     description: {
-      en: "Cut above the knee in stretch woven fabric, with a zip pocket for your phone and keys.",
-      zh: "膝上長度，彈性平織布料，附拉鍊口袋，可放手機與鑰匙。"
+      en: "Heavyweight cotton with dropped shoulders and a boxy fit. The large OFFRACK print sits across the back in a quiet tonal grey.",
+      zh: "厚磅純棉，落肩寬版剪裁。背後的 OFFRACK 大字採低調同色系灰。"
     },
     images: ["images/product-04-a.jpg", "images/product-04-b.jpg"],
     featured: true
   },
   {
     id: "05",
-    category: "bottoms",
-    name: { en: "Tapered Joggers", zh: "錐形束口褲" },
-    price: 1580,
+    category: "tops",
+    name: { en: "Compression Tee", zh: "緊身壓縮短袖" },
+    price: 980,
     description: {
-      en: "Roomy at the thigh, narrow at the ankle. Clean enough to wear to class or to work.",
-      zh: "大腿寬鬆、褲口收窄，俐落的線條上課上班都能穿。"
+      en: "A tight compression fit in smooth, stretchy fabric that holds its shape set after set. Small spaced-out wordmark on the chest.",
+      zh: "光滑高彈性布料的緊身壓縮版型，一組接一組都不變形。胸前印有小字間距的品牌字樣。"
     },
     images: ["images/product-05-a.jpg", "images/product-05-b.jpg"],
-    featured: true
-  },
-  {
-    id: "06",
-    category: "bottoms",
-    name: { en: "Relaxed Sweatpants", zh: "寬版棉褲" },
-    price: 1680,
-    description: {
-      en: "Straight, loose legs in heavy cotton. For warm-ups, rest days and the trip home.",
-      zh: "直筒寬版剪裁，厚磅棉料。熱身、休息日、回家路上都合適。"
-    },
-    images: ["images/product-06-a.jpg", "images/product-06-b.jpg"],
     featured: false
+  },
+
+  // ---------- BOTTOMS ----------
+  {
+    id: "02",
+    category: "bottoms",
+    name: { en: "5\" Training Shorts", zh: "5 吋訓練短褲" },
+    price: 1180,
+    description: {
+      en: "Light woven shorts with a 5-inch inseam, an elastic drawcord waist and side pockets. Short enough for squats, clean enough for the street.",
+      zh: "5 吋內長的輕量平織短褲，鬆緊抽繩褲頭加側邊口袋。深蹲不卡腿，穿上街也俐落。"
+    },
+    images: ["images/product-02-a.jpg", "images/product-02-b.jpg"],
+    featured: true
   },
 
   // ---------- ACCESSORIES ----------
   {
-    id: "07",
+    id: "06",
     category: "accessories",
-    name: { en: "Lifting Gloves", zh: "重訓手套" },
-    price: 690,
+    name: { en: "Lifting Grips", zh: "重訓拉力帶" },
+    price: 1680,
     description: {
-      en: "Padded palms for grip and a breathable back, with a wide strap at the wrist.",
-      zh: "掌心加厚防滑，手背透氣，搭配寬版腕帶。"
+      en: "Padded wrist wraps with a rubber palm grip that wraps the bar for heavy pulls and deadlifts. Metal D-ring buckle, sold as a pair.",
+      zh: "加厚護腕搭配橡膠掌心握帶，硬舉、划船時包覆槓鈴更好抓。金屬 D 形扣環，一組兩入。"
     },
-    images: ["images/product-07-a.jpg", "images/product-07-b.jpg"],
-    featured: false
-  },
-  {
-    id: "08",
-    category: "accessories",
-    name: { en: "Crew Socks, 3 Pairs", zh: "中筒襪三入組" },
-    price: 420,
-    description: {
-      en: "Cushioned at the heel and toe, with a ribbed cuff that stays up.",
-      zh: "腳跟與腳尖加厚緩衝，羅紋襪口不易滑落。"
-    },
-    images: ["images/product-08-a.jpg", "images/product-08-b.jpg"],
-    featured: false
-  },
-  {
-    id: "09",
-    category: "accessories",
-    name: { en: "Lifting Belt", zh: "重訓腰帶" },
-    price: 1280,
-    description: {
-      en: "Firm support for squats and deadlifts, with a quick-release buckle.",
-      zh: "深蹲與硬舉時提供穩定支撐，快拆扣環穿脫方便。"
-    },
-    images: ["images/product-09-a.jpg", "images/product-09-b.jpg"],
-    featured: false
+    images: ["images/product-06-a.jpg", "images/product-06-b.jpg"],
+    featured: true
   }
 ];

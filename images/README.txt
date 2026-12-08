@@ -47,15 +47,15 @@ PRODUCT PICTURES - all portrait 4:5 (1200 x 1500)
   b = second picture: shown when the mouse is over a card,
       and second in the Product page gallery
 
-product-01-a.jpg   product-01-b.jpg   Training Tee          (Tops, featured on Home)
-product-02-a.jpg   product-02-b.jpg   Cut-Off Tank          (Tops)
-product-03-a.jpg   product-03-b.jpg   Heavyweight Hoodie    (Tops, featured on Home)
-product-04-a.jpg   product-04-b.jpg   Training Shorts       (Bottoms, featured on Home)
-product-05-a.jpg   product-05-b.jpg   Tapered Joggers       (Bottoms, featured on Home)
-product-06-a.jpg   product-06-b.jpg   Relaxed Sweatpants    (Bottoms)
-product-07-a.jpg   product-07-b.jpg   Lifting Gloves        (Accessories)
-product-08-a.jpg   product-08-b.jpg   Crew Socks, 3 Pairs   (Accessories)
-product-09-a.jpg   product-09-b.jpg   Lifting Belt          (Accessories)
+product-01-a.jpg   product-01-b.jpg   Baselayer Tee              (Tops, featured on Home)
+product-02-a.jpg   product-02-b.jpg   5" Training Shorts         (Bottoms, featured on Home)
+product-03-a.jpg   product-03-b.jpg   Seamless Tee               (Tops)
+product-04-a.jpg   product-04-b.jpg   Oversized Back-Print Tee   (Tops, featured on Home)
+product-05-a.jpg   product-05-b.jpg   Compression Tee            (Tops)
+product-06-a.jpg   product-06-b.jpg   Lifting Grips              (Accessories, featured on Home)
+
+The current product pictures are AI-generated pack shots (originals in the
+packshots folder). The b pictures are close-ups cut from the same image.
 
 To change a product's name, price or description, edit js/products.js
 To change any other text, edit js/i18n.js
